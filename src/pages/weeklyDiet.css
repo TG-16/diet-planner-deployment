@@ -1,0 +1,48 @@
+.weeklyDiet {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    background-color: var(--bg-color);
+    padding-bottom: var(--space-xl);
+}
+
+.profilePic {
+    width: 16vh;
+    height: 16vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    align-self: center;
+    margin-top: var(--space-lg);
+}
+
+.profilePic img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    filter: drop-shadow(5px 6px 2.5px rgba(0,0,0,0.5));
+}
+
+.profile {
+    display: flex;
+    justify-content: space-around;
+    margin: var(--space-md);
+    color: var(--text-primary);
+}
+
+.targetSummary {
+    margin: 0 var(--space-lg) var(--space-lg);
+    padding: var(--space-md);
+    background-color: var(--card-bg);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    color: var(--text-secondary);
+    font-size: 14px;
+    text-align: center;
+}
+
+.targetSummary strong {
+    color: var(--primary-color);
+}

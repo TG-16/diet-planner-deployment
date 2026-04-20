@@ -1,0 +1,134 @@
+.day {
+    margin: 11% 0%;
+    margin-bottom: -0.1%;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: var(--primary-color);
+    padding: 2% 0%;
+    color: var(--button-text);
+}
+
+.headings {
+    display: flex;
+    justify-content: space-around;
+    margin: 3% 6%;
+    margin-bottom: -2% ;
+    padding: 0px;
+    font-size: 18px;
+    font-weight: bold;
+    font-style:oblique;
+}
+
+.headings p {
+    margin: 0%;
+    text-decoration: underline;
+}
+
+.back {
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    border-radius: var(--radius-sm);
+    width: 30%;
+    height: 5%;
+    font-size: large;
+    border: none;
+    padding: var(--space-xs);
+    box-shadow: var(--shadow-md);
+    margin-top: 4%;
+    cursor: pointer;
+}
+
+.back:hover, .back:active {
+    background-color: var(--primary-hover);
+}
+
+.description {
+    display: flex;
+    border-bottom: 2.5px solid;
+    outline: none;
+    box-shadow: var(--shadow-md);
+    border-radius: var(--radius-lg);
+    border-color: var(--primary-color);
+    justify-content:space-between;
+    margin: 3% 6%;
+    position: relative;
+    background-color: var(--card-bg);
+}
+
+.description:hover {
+    box-shadow:0px 0px 9px rgba(0,0,0,0.1);
+}
+
+.description::before,
+.description::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 2px;
+  height: 10%;
+}
+
+.description::before {
+  margin-bottom:1% ;
+  left: 0;
+  border-left: 2.5px solid var(--primary-color);
+  border-bottom-left-radius: var(--radius-lg);
+}
+
+.description::after {
+  margin-bottom:1% ;
+  right: 0;
+  border-right: 2.5px solid var(--primary-color);
+  border-bottom-right-radius: var(--radius-lg);
+}
+
+.mainMeal, .calories, .ads {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.calories {
+    width: 30%;
+    font-size: 13px;
+}
+
+.mainMeal img, .ads img {
+    width: 50%;
+    aspect-ratio: 1/1;
+    filter: drop-shadow(5px 6px 2.5px rgba(0,0,0,0.5));
+    border-color: var(--primary-color);
+    border-radius: 50%;
+    transition: all ease 0.3s;
+    position: relative;
+}
+
+.mainMeal img:hover, .ads img:hover {
+    animation: bouncec 1.3s infinite ease-in-out;
+    transform: scale(1.1);
+}
+
+@keyframes bouncec {
+    from { top: 0% }
+    50% { top: -5% }
+    to { top : 0% }
+}
+
+.mainMeal img {
+    width: 80%;
+}
+
+.ads {
+    padding-top: 3%;
+}
+
+.ads p, .mainMeal p {
+    margin-top: 0;
+}
+
+@media (min-width: 321px) {
+    .day { margin: 3% 0%; }
+    .back { margin-bottom: 4%; }
+}
